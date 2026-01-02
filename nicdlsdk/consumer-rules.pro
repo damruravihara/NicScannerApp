@@ -1,0 +1,3 @@
+-keep class com.example.nicdlsdk.** { *; }
+-keep class com.example.nicdlsdk.model.** { *; }
+-keep interface com.example.nicdlsdk.ScanCallback { *; }
